@@ -1,0 +1,1 @@
+{"name": "test_e2e_order_flow", "status": "passed", "description": "\nUI + API + DB-style validation\n", "start": 1768737261634, "stop": 1768737261716, "uuid": "254975f7-0ec0-4e23-b73b-c3aca84cffb2", "testCaseId": "c65ceea11bf908b8b8f71d248794d435", "fullName": "src.ui.tests.test_e2e_order_flow#test_e2e_order_flow", "titlePath": ["src", "ui", "tests", "test_e2e_order_flow.py"]}

@@ -1,0 +1,7 @@
+# Which environment to use
+env: dev
+
+dev:
+  base_url: "https://www.saucedemo.com"
+  username: "standard_user"
+  password: "secret_sauce"
