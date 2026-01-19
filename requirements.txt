@@ -1,0 +1,6 @@
+pytest
+pytest-xdist
+playwright
+requests
+pyyaml
+allure-pytest
